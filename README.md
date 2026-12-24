@@ -28,10 +28,15 @@ ITIL v5-aligned IT operations skills for system administrators — incident resp
 ## Installation
 
 ```bash
-# From marketplace
-/plugin marketplace add bouob/sysadmin-skills
+# Via the bouob-plugins marketplace (recommended)
+/plugin marketplace add bouob/claude-plugins
+/plugin install sysadmin-skills@bouob-plugins
 
-# Local development
+# Or directly from this repo
+/plugin marketplace add bouob/sysadmin-skills
+/plugin install sysadmin-skills@sysadmin-skills
+
+# Or load directly during development
 claude --plugin-dir ./sysadmin-skills
 ```
 
