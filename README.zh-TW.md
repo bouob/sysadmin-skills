@@ -28,10 +28,15 @@
 ## 安裝
 
 ```bash
-# 從 marketplace 安裝
-/plugin marketplace add bouob/sysadmin-skills
+# 透過 bouob-plugins marketplace（推薦）
+/plugin marketplace add bouob/claude-plugins
+/plugin install sysadmin-skills@bouob-plugins
 
-# 本地開發
+# 或直接從本 repo 安裝
+/plugin marketplace add bouob/sysadmin-skills
+/plugin install sysadmin-skills@sysadmin-skills
+
+# 或在開發時直接載入
 claude --plugin-dir ./sysadmin-skills
 ```
 
